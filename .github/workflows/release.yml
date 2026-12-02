@@ -1,0 +1,34 @@
+name: Build and Release PDF
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile LaTeX document
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          args: -pdf -outdir=build -interaction=nonstopmode -file-line-error
+
+      - name: Generate release name
+        id: release_name
+        run: echo "name=${GITHUB_REPOSITORY#*/}-$(TZ='America/Argentina/Buenos_Aires' date +'%Y%m%d-%H%M%S')" >> "$GITHUB_OUTPUT"
+
+      - name: Publish PDF to GitHub Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.release_name.outputs.name }}
+          name: ${{ steps.release_name.outputs.name }}
+          files: build/main.pdf

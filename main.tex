@@ -7,6 +7,7 @@
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
 \usepackage{hyperref}
+\usepackage{siunitx}
 
 \title{Economía}
 \author{Martín Stanicio}
@@ -15,5 +16,68 @@
 \begin{document}
 
 \maketitle
+
+\section{Guía de estudio}
+
+\begin{enumerate}
+    \item Una empresa produce un conmutador de regulación electrónica. El costo
+          fijo \(CF\) es de \(\mathdollar \num{73000} / \text{mes}\) y el costo
+          por unidad es de \(\mathdollar \num{83}\). El precio de venta es de
+          \(p = \mathdollar \num{180} - \mathdollar \num{0.02} \cdot D\). Para
+          esta situación determine:
+
+          \begin{enumerate}
+              \item Volumen óptimo de producción.
+
+                    Calculo la fórmula de utilidad en función de la demanda.
+                    \begin{align*}
+                        U \left( D \right) & = TR - CT                                                                                                                          \\
+                                           & = p \cdot D - CF - cv \cdot D                                                                                                      \\
+                                           & = \left( \mathdollar \num{180} - \mathdollar \num{0.02} \cdot D \right) D - \mathdollar \num{73000} - \mathdollar \num{83} \cdot D \\
+                                           & = \mathdollar \num{180} \cdot D - \mathdollar \num{0.02} \cdot D^2 - \mathdollar \num{73000} - \mathdollar \num{83} \cdot D        \\
+                                           & = - \mathdollar \num{0.02} \cdot D^2 + \mathdollar \num{97} \cdot D - \mathdollar \num{73000}
+                    \end{align*}
+
+                    La utilidad está representada por una parábola con
+                    concavidad hacia abajo (coeficiente principal negativo).
+                    Calculo su punto máximo mediante su derivada primera
+                    \begin{equation*}
+                        U' \left( D \right)
+                        =        - \mathdollar \num{0.04} \cdot D
+                                 + \mathdollar \num{97}
+                        =        0
+                        \implies D
+                        =        \frac{\mathdollar \num{97}}{\mathdollar \num{0.04}}
+                        =        \num{2425}
+                    \end{equation*}
+
+                    El volumen óptimo de producción, es decir, la demanda para
+                    la cual la utilidad es máxima, es de \(D = \num{2425}\)
+                    unidades.
+
+              \item Utilidad para el volumen óptimo.
+                    \begin{equation*}
+                        U \left( \num{2425} \right)
+                        = - \mathdollar \num{0.02} \cdot \num{2425}^2
+                          + \mathdollar \num{97} \cdot \num{2425}
+                          - \mathdollar \num{73000}
+                        = \mathdollar \num{44612.5}
+                    \end{equation*}
+
+              \item Intervalo de demanda rentable.
+
+                    El intervalo de demanda rentable es aquel entre las raíces
+                    de la función de utilidad.
+                    \begin{align*}
+                        U \left( D \right) & = - \mathdollar \num{0.02} \cdot D^2 + \mathdollar \num{97} \cdot D - \mathdollar \num{73000}                                                                                                           \\
+                        D                  & = \frac{- \mathdollar \num{97} \pm \sqrt{\left( \mathdollar \num{97} \right)^2 - 4 \left( - \mathdollar \num{0.02} \right) \left( - \mathdollar \num{73000} \right)}}{- \mathdollar \num{0.02} \cdot 2} \\
+                        D                  & = - \frac{- \num{97} \pm \sqrt{\num{9409} - \num{5840}}}{\num{0.04}}                                                                                                                                    \\
+                        D                  & \in \left\{ \num{931.47}, \ \num{3918.53} \right\}
+                    \end{align*}
+
+                    Por lo tanto, la empresa debe producir entre \num{932} y
+                    \num{3918} unidades para ser rentable.
+          \end{enumerate}
+\end{enumerate}
 
 \end{document}

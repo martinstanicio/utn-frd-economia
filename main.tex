@@ -5,9 +5,11 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{amsmath,amssymb}
+\usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{hyperref}
 \usepackage{siunitx}
+\usepackage{tabularx}
 
 \title{Economía}
 \author{Martín Stanicio}
@@ -162,6 +164,55 @@
           mínimo local. Por lo tanto, la velocidad que minimiza el costo total
           por kilómetro es de
           \(v^* \approx \num{630.96} \ \text{km} / \text{h}\).
+
+    \item Usted está a cargo de una planta que consta de tres líneas A, B y C.
+          El departamento A ocupa \(100 \ \text{m}^2\) y el producto X es uno de
+          los que produce el departamento A. La tasa de producción de X es de
+          \(576 \ \text{piezas} / \text{día}\) a un costo de:
+
+          \begin{table}[htbp]
+              \centering
+              \begin{tabularx}{\textwidth}{l X r}
+                  \toprule
+                  \textbf{Item}        & \textbf{Observaciones}                                                                                                                                                 & \textbf{Costo \textdollar} \\
+                  \midrule
+                  Mano de obra directa & Un operador que trabaja \(4 \ \text{h} / \text{día}\) a \(\mathdollar \num{22.5} / \text{h}\) y un supervisor a tiempo parcial a \(\mathdollar \num{30} / \text{día}\) & \num{120}                  \\
+                  Material             &                                                                                                                                                                        & \num{86.4}                 \\
+                  Costos generales     & A \(\mathdollar \num{0.82} / \text{m}^2\) de área utilizada                                                                                                            & \num{82}                   \\
+                  Costo total diario   &                                                                                                                                                                        & \num{288.4}                \\
+                  \bottomrule
+              \end{tabularx}
+          \end{table}
+
+          Una importadora comercializa el mismo producto fabricado en China a
+          \(\mathdollar \num{0.35} / \text{unidad}\), por tanto, usted puede
+          estar incurriendo en un trabajo a pérdida. Decida si quiere cerrar
+          esta unidad productiva teniendo en cuenta que:
+          \begin{itemize}
+              \item El operador que se utiliza para producir el producto X no
+                    puede ser despedido porque produce otros productos H, Z, F.
+              \item Al supervisor se le pueden reasignar otras tareas lo cual el
+                    costo de este se puede absorber con otras líneas de
+                    producción.
+              \item El espacio ocupado por la línea que produce X no puede
+                    reaprovecharse.
+              \item Se reduce en \(\mathdollar 10 / \text{día}\) los costos
+                    generales en concepto de variables como energía si se deja
+                    de producir A.
+          \end{itemize}
+
+          Para que valga la pena cerrar la unidad productiva, el costo evitable
+          de la misma debe ser mayor al costo de importar el producto.
+
+          Teniendo en cuenta que ni el operador ni el supervisor pueden ser
+          despedidos, y que los costos generales solo se pueden reducir en
+          \(\mathdollar \num{10} / \text{día}\), el costo diario evitable es de
+          \(\mathdollar \num{86.4} + \mathdollar \num{10} = \mathdollar \num{96.4}\).
+
+          El costo evitable por pieza es de
+          \(\mathdollar \num{96.4} / 576 = \mathdollar \num{0.17}\), menor al
+          costo por pieza del producto importado de \(\mathdollar \num{0.35}\).
+          Por lo tanto, no conviene cerrar la unidad productiva.
 \end{enumerate}
 
 \end{document}

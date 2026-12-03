@@ -80,4 +80,88 @@
           \end{enumerate}
 \end{enumerate}
 
+\section{Ejercicios de parcial}
+
+\begin{enumerate}
+    \item El costo de operación de un aeroplano comercial a reacción varia a una
+          potencia de \(3 / 2\) de su velocidad
+          (\(C_0 = k \cdot n \cdot v^{3 / 2}\)). Donde:
+
+          \begin{itemize}
+              \item \(n\) es la longitud del viaje en kilómetros.
+              \item \(k\) es la constante de proporcionalidad.
+              \item \(v\) es la velocidad en kilómetros por hora.
+              \item Se sabe que a \(\num{600} \ \text{km} / \text{h}\) el costo
+                    es de \(\mathdollar \num{300} / \text{km}\)
+          \end{itemize}
+
+          La aerolínea desea minimizar el costo de operación, pero debe
+          balancearse con el costo de la hora del pasajero fijado en
+          \(\mathdollar \num{300000}\) por hora. ¿A qué velocidad se minimiza el
+          costo de operación con la contrapartida del costo de la hora del
+          pasajero?
+
+          Calculo la constante de proporcionalidad \(k\).
+          \begin{equation*}
+              C_0
+              =        k \cdot n \cdot v^\frac{3}{2}
+              \implies k
+              =        \frac{C_0}{n} \cdot v^{-\frac{3}{2}}
+              =        \frac{\mathdollar \num{300}}{1 \ \text{km}} \cdot \left( \frac{\num{600} \ \text{km}}{\text{h}} \right)^{-\frac{3}{2}}
+              \approx  \frac{\mathdollar \num{0.02}}{\text{km}} \cdot \left( \frac{\text{h}}{\text{km}} \right)^{\frac{3}{2}}
+              \implies C_0
+              =        \frac{n}{\num{50}} \cdot v^\frac{3}{2}
+          \end{equation*}
+
+          Reescribo el costo de operación del avión por kilómetro recorrido en
+          función de la velocidad \(v\).
+          \begin{equation*}
+              C_0 =        \frac{n}{\num{50}} \cdot v^\frac{3}{2}
+                  \implies \frac{C_0}{n}
+                  =        \frac{v^\frac{3}{2}}{\num{50}}
+          \end{equation*}
+
+          Es posible escribir el costo por hora del pasajero en función de la
+          velocidad \(v\), sabiendo que \(n = v t\).
+          \begin{equation*}
+              C_1 =        \mathdollar \num{300000} \cdot t
+                  =        \mathdollar \num{300000} \cdot \frac{n}{v}
+                  \implies \frac{C_1}{n}
+                  =        \frac{\num{300000}}{v}
+                  =        \num{300000} \cdot v^{-1}
+          \end{equation*}
+
+          Calculo el costo total por kilómetro en función de la velocidad \(v\).
+          \begin{equation*}
+              CT \left( v \right) = \frac{v^\frac{3}{2}}{\num{50}}
+                                    + \num{300000} \cdot v^{-1}
+          \end{equation*}
+
+          Calculo la derivada primera de la función y calculo su punto mínimo.
+          \begin{align*}
+              CT' \left( v \right)                         & = \frac{\num{3}}{\num{100}} \cdot v^\frac{1}{2} - \num{300000} \cdot v^{-2}                     \\
+              0                                            & = \frac{\num{3}}{\num{100}} \cdot v^\frac{1}{2} - \num{300000} \cdot v^{-2}                     \\
+              \num{300000} \cdot v^{-2}                    & = \frac{\num{3}}{\num{100}} \cdot v^\frac{1}{2}                                                 \\
+              \frac{\num{300000} \cdot \num{100}}{\num{3}} & = v^\frac{1}{2} \cdot v^{2}                                                                     \\
+              10^7                                         & = v^\frac{5}{2}                                                                                 \\
+              v^*                                          & = \left( 10^7 \right)^\frac{2}{5} = 10^\frac{14}{5} \approx \num{630.96} \ \text{km} / \text{h}
+          \end{align*}
+
+          Calculo el valor de la segunda derivada en \(v = v^*\).
+          \begin{equation*}
+              CT'' \left( v \right)
+              =        \frac{\num{3}}{\num{200}} \cdot v^{-\frac{1}{2}}
+                       + \num{600000} \cdot v^{-3}
+              \implies CT'' \left( v^* \right)
+              =        \frac{\num{3}}{\num{200}} \cdot 10^{-\frac{7}{5}}
+                       + \num{600000} \cdot 10^{-\frac{42}{5}}
+              \approx  \num{0.003}
+          \end{equation*}
+
+          Como \(CT'' \left( v^* \right) > 0\), el punto crítico \(v^*\) es un
+          mínimo local. Por lo tanto, la velocidad que minimiza el costo total
+          por kilómetro es de
+          \(v^* \approx \num{630.96} \ \text{km} / \text{h}\).
+\end{enumerate}
+
 \end{document}

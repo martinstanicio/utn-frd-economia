@@ -213,6 +213,128 @@
           \(\mathdollar \num{96.4} / 576 = \mathdollar \num{0.17}\), menor al
           costo por pieza del producto importado de \(\mathdollar \num{0.35}\).
           Por lo tanto, no conviene cerrar la unidad productiva.
+
+    \item Se tiene un proceso productivo que demanda una inversión de
+          \(\text{U\textdollar S} \ \num{19100000}\) con un 40\% de aporte con
+          un crédito nacional al 65\% anual en pesos (fijo) y el resto con
+          accionistas. El costo fijo es de
+          \(\text{U\textdollar S} \ \num{65000} / \text{año}\) y el variable es
+          de \(\text{U\textdollar S} \ \num{1234.4} / \text{tonelada}\). El
+          precio de la tonelada es de
+          \(\text{U\textdollar S} \ \num{9400} - \text{U\textdollar S} \ \num{0.8} \cdot D\).
+
+          La tasa de interés de los accionistas deberá calcularla en base a la
+          situación coyuntural actual Argentina.
+
+          Se espera que el comisionamiento de la unidad industrial conlleve al
+          menos 4 meses donde no habrá ingresos por ventas.
+
+          Si el crédito de la entidad financiera se paga en 5 cuotas anuales
+          idénticas determine el rango lucrable del emprendimiento y si es
+          rentable o no durante el periodo de repago de deuda.
+
+          \begin{equation*}
+              A = P \cdot \frac{i \cdot \left( 1 + i \right)^n}{\left( i + 1 \right)^n - 1}
+          \end{equation*}
+
+          El 40\% de la inversión es de
+          \(\text{U\textdollar S} \ \num{7640000}\) y se financia mediante un
+          crédito nacional al 65\% anual en pesos en 5 cuotas anuales idénticas
+          (sistema francés). El 60\% restante de la inversión es de los
+          accionistas, y representa \(\text{U\textdollar S} \ \num{11460000}\).
+
+          Calculo la utilidad anual en función de la demanda \(D\).
+          \begin{align*}
+              U \left( D \right) & = TR - CT                                                                                                                                                                                                   \\
+                                 & = \left( \text{U\textdollar S} \ \num{9400} - \text{U\textdollar S} \ \num{0.8} \cdot D \right) \cdot D - \left( \text{U\textdollar S} \ \num{65000} + \text{U\textdollar S} \ \num{1234.4} \cdot D \right) \\
+                                 & = - \text{U\textdollar S} \ \num{0.8} \cdot D^2 + \left( \text{U\textdollar S} \ \num{9400} - \text{U\textdollar S} \ \num{1234.4} \right) \cdot D - \text{U\textdollar S} \ \num{65000}                    \\
+                                 & = - \text{U\textdollar S} \ \num{0.8} \cdot D^2 + \text{U\textdollar S} \ \num{8165.6} \cdot D - \text{U\textdollar S} \ \num{65000}
+          \end{align*}
+
+          Calculo el rango de demanda lucrable del emprendimiento en toneladas.
+          \begin{align*}
+              D & = \frac{- \text{U\textdollar S} \ \num{8165.6} \pm \sqrt{\left( \text{U\textdollar S} \ \num{8165.6} \right)^2 - 4 \left( - \text{U\textdollar S} \ \num{0.8} \right) \left( - \text{U\textdollar S} \ \num{65000} \right)}}{2 \cdot \left( - \text{U\textdollar S} \ \num{0.8} \right)} \\
+                & = \frac{- \num{8165.6} \pm \sqrt{\num{66677023} - \num{208000}}}{- \num{1.6}}                                                                                                                                                                                                            \\
+                & = \frac{- \num{8165.6} \pm 8152.8537}{- \num{1.6}}                                                                                                                                                                                                                                       \\
+              D & \in \left( \num{7.9664}, \ \num{10199.034} \right) \implies U \left( D \right) > 0
+          \end{align*}
+
+          Calculo el volumen de producción óptimo \(D^*\).
+          \begin{align*}
+              U' \left( D^* \right)                       & = - \text{U\textdollar S} \ \num{1.6} \cdot D^* + \text{U\textdollar S} \ \num{8165.6} = 0 \\
+              \text{U\textdollar S} \ \num{1.6} \cdot D^* & = \text{U\textdollar S} \ \num{8165.6}                                                     \\
+              D^*                                         & = \frac{\num{8165.6}}{\num{1.6}}                                                           \\
+              D^*                                         & = \num{5103.5}
+          \end{align*}
+
+          Calculo la utilidad máxima anual \(U \left( D^* \right)\)
+          correspondiente a los años 2 a 5 (\(U_2\), \(U_3\), \(U_4\), \(U_5\)).
+          \begin{equation*}
+              U \left( D^* \right)
+              = - \text{U\textdollar S} \ \num{0.8} \cdot \left( \num{5103.5} \right)^2
+                + \text{U\textdollar S} \ \num{8165.6} \cdot \num{5103.5}
+                - \text{U\textdollar S} \ \num{65000}
+              = \text{U\textdollar S} \ \num{20771570}
+          \end{equation*}
+
+          Calculo la utilidad máxima durante el primer año \(U_1\), teniendo en
+          cuenta que no se podrán realizar ventas durante los primeros 4 meses:
+          \(U \left( D^* \cdot \left( 12 - 4 \right) / 12 \right)\).
+          \begin{equation*}
+              U_1
+              = - \text{U\textdollar S} \ \num{0.8} \cdot \left( \num{5103.5} \cdot \frac{12 - 4}{12} \right)^2
+                + \text{U\textdollar S} \ \num{8165.6} \cdot \num{5103.5} \cdot \frac{12 - 4}{12}
+                - \text{U\textdollar S} \ \num{65000}
+              = \text{U\textdollar S} \ \num{18456395}
+          \end{equation*}
+
+          Asumo que la tasa de cambio actual es de
+          \(\text{U\textdollar S} \ \num{1} = \mathdollar \num{1550}\) y la tasa
+          de cambio futura esperada es de
+          \(\text{U\textdollar S} \ \num{1} = \mathdollar \num{1800}\). Calculo
+          la devaluación.
+          \begin{equation*}
+              \pi = \frac{\mathdollar \num{1800} - \mathdollar \num{1550}}{\mathdollar \num{1550}}
+                  = \num{0.16}
+          \end{equation*}
+
+          Calculo la tasa de interés efectiva anual \(r\) con la ecuación de
+          Fisher.
+          \begin{equation*}
+              \left( 1 + i \right)
+              =        \left( 1 + r \right) \left( 1 + \pi \right)
+              \implies r
+              =        \frac{1 + i}{1 + \pi} - 1
+              =        \frac{1 + \num{0.65}}{1 + \num{0.16}} - 1
+              =        \num{0.42}
+          \end{equation*}
+
+          Calculo la cuota anual \(A\) del crédito nacional, teniendo en cuenta
+          que utiliza sistema francés de amortización. Utilizo la tasa de
+          interés efectiva anual \(r\) y el número de cuotas \(n = 5\).
+          \begin{equation*}
+              A
+              = P \cdot \frac{r \cdot \left( 1 + r \right)^n}{\left( r + 1 \right)^n - 1}
+              = \text{U\textdollar S} \ \num{7640000} \cdot \frac{0.42 \cdot \left( 1 + 0.42 \right)^5}{\left( 0.42 + 1 \right)^5 - 1}
+              = \text{U\textdollar S} \ \num{3881006.4}
+          \end{equation*}
+
+          Los inversores requieren un rendimiento del \(k_e = 0.3\) anual para
+          considerar el emprendimiento como rentable. Calculo el valor actual
+          neto \(VAN\), utilizando la inversión inicial
+          \(I = \text{U\textdollar S} \ \num{11460000}\).
+          \begin{equation*}
+              VAN = -I
+                    + \frac{U_1 - A}{\left( 1 + k_e \right)^1}
+                    + \frac{U_2 - A}{\left( 1 + k_e \right)^2}
+                    + \frac{U_3 - A}{\left( 1 + k_e \right)^3}
+                    + \frac{U_4 - A}{\left( 1 + k_e \right)^4}
+                    + \frac{U_5 - A}{\left( 1 + k_e \right)^5}
+                  = \text{U\textdollar S} \ \num{27897242}
+          \end{equation*}
+
+          Como \(VAN > 0\), el proyecto cumple con la rentabilidad exigida del
+          30\%. Por lo tanto, es rentable.
 \end{enumerate}
 
 \end{document}

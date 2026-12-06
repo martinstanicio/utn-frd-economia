@@ -335,6 +335,58 @@
 
           Como \(VAN > 0\), el proyecto cumple con la rentabilidad exigida del
           30\%. Por lo tanto, es rentable.
+
+    \item En EEUU la mayoría de las universidades son pagas, no así en Argentina
+          donde contamos con más alternativas. Supongamos que el nuevo gobierno
+          toma un esquema similar al de EEUU para ahorrar en función de la
+          previsión de estudios universitarios de los hijos.
+
+          Con este ejemplo: En el momento de nacer su hija, los padres depositan
+          \(\text{U\textdollar S} \num{1500}\) en una cuenta que abona el
+          \(8\%\); dicha cantidad la consigna cada cumpleaños. Al cumplir 12
+          años, aumentó sus consignaciones a
+          \(\text{U\textdollar S} \num{3000}\).
+
+          Si una carrera de ingeniería (ITBA, UCA, Austral) en Argentina (hoy)
+          cuesta \(\text{U\textdollar S} \num{120000}\):
+
+          Calcular la suma que tendrá a disposición de ella a los 18 años y si
+          le alcanzará para completar su carrera en 5 años.
+
+          Calculo el monto acumulado durante los primeros 12 años. Multiplico
+          por \(\left( 1 + i \right)^1\) para contabilizar el depósito realizado
+          en el momento del nacimiento.
+          \begin{equation*}
+              F_{12}
+              = A_1 \cdot \frac{\left( 1 + i \right)^n - 1}{i} \cdot \left( 1 + i \right)^1
+              = \text{U\textdollar S} \num{1500} \cdot \frac{\left( 1 + 0.08 \right)^{12} - 1}{0.08} \cdot \left( 1 + 0.08 \right)
+              = \text{U\textdollar S} \num{30742.945}
+          \end{equation*}
+
+          El monto final está compuesto por dos partes: el monto ya acumulado
+          que continúa generando intereses; y por otro lado, se realizan nuevas
+          consignaciones durante los seis años restantes. Multiplico por
+          \(\left( 1 + i \right)^1\) para considerar la capitalización desde el
+          cumpleaños 17 hasta el 18.
+          \begin{align*}
+              F_{18} & = F_{12} \cdot \left( 1 + i \right)^n + A_2 \cdot \frac{\left( 1 + i \right)^n - 1}{i} \cdot \left( 1 + i \right)^1                                                                       \\
+                     & = \text{U\textdollar S} \num{30742.945} \cdot \left( 1 + 0.08 \right)^6 + \text{U\textdollar S} \num{3000} \cdot \frac{\left( 1 + 0.08 \right)^6 - 1}{0.08} \cdot \left( 1 + 0.08 \right) \\
+                     & = \text{U\textdollar S} \num{72553.6}
+          \end{align*}
+
+          Para pagar la carrera de ingeniería se deben realizar 5 pagos anuales
+          de \(\text{U\textdollar S} \num{24000}\). Calculo el valor presente de
+          los pagos.
+          \begin{equation*}
+              P
+              = A \cdot \frac{\left( 1 + i \right)^n - 1}{i \cdot \left( 1 + i \right)^n}
+              = \text{U\textdollar S} \num{24000} \cdot \frac{\left( 1 + 0.08 \right)^5 - 1}{0.08 \cdot \left( 1 + 0.08 \right)^5}
+              = \text{U\textdollar S} \num{95825.041}
+          \end{equation*}
+
+          Como \(F_{18} < P\), el monto acumulado a los 18 años no alcanza para
+          cubrir el costo de la carrera de ingeniería. Por lo tanto, no le
+          alcanzará para completar su carrera en 5 años.
 \end{enumerate}
 
 \section{Ejercicios generados por IA}

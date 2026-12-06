@@ -337,4 +337,125 @@
           30\%. Por lo tanto, es rentable.
 \end{enumerate}
 
+\section{Ejercicios generados por IA}
+
+\begin{enumerate}
+    \item Se evalúa la instalación de una línea de producción que demanda una
+          inversión inicial en activos fijos de
+          \(\text{U\textdollar S} \ \num{60000}\), depreciables linealmente en 3
+          años sin valor residual
+          (\(D\&A = \text{U\textdollar S} \ \num{20000}/\text{año}\)).
+
+          Para la operación se proyectan ingresos anuales por ventas de
+          \(X = \text{U\textdollar S} \ \num{80000}\) y costos operativos
+          desembolsables (\(OPEX\)) de
+          \(\text{U\textdollar S} \ \num{35000} / \text{año}\). No se prevén
+          reinversiones en \(CAPEX\) ni variaciones de capital de trabajo
+          (\(\Delta NWC = \num{0}\)). La alícuota del impuesto a las ganancias
+          es del \(T = 30\%\). La estructura de financiamiento elegida es de
+          \(D / V = \num{40}\&\) de deuda bancaria a una tasa nominal
+          \(k_d = 10\%\) anual y \(E / V = \num{60}\&\) de capital propio.
+
+          Se dispone de la siguiente información del mercado de capitales: la
+          tasa libre de riesgo es \(R_f = 4\%\), el rendimiento esperado del
+          mercado es \(R_m = 12\%\), y el coeficiente de riesgo sistemático del
+          sector es \(\beta = \num{1.25}\).
+
+          \begin{enumerate}
+              \item Determine el costo del capital propio (\(k_e\)) y la tasa de
+                    descuento del proyecto (\(\text{WACC}\)).
+
+                    Calculo el costo del capital propio \(k_e\) mediante el CAPM
+                    (Capial Asset Pricing Model).
+                    \begin{equation*}
+                        k_e
+                        = R_f + \beta \cdot \left( R_m - R_f \right)
+                        = \num{0.04}
+                          + \num{1.25} \cdot \left( \num{0.12} - \num{0.04} \right)
+                        = \num{0.14}
+                    \end{equation*}
+
+                    Calculo el costo promedio ponderado de capital (\(WACC\))
+                    del proyecto, utilizando el costo del capital propio
+                    \(k_e\), el costo de la deuda \(k_d\), y la alícuota del
+                    impuesto a las ganancias \(T\).
+                    \begin{equation*}
+                        WACC
+                        = \frac{E}{V} \cdot k_e
+                          + \frac{D}{V} \cdot k_d \cdot \left( \num{1} - T \right)
+                        = \num{0.6} \cdot \num{0.14}
+                          + \num{0.4} \cdot \num{0.1} \cdot \left( \num{1} - \num{0.3} \right)
+                        = \num{0.112}
+                    \end{equation*}
+              \item Determine el Flujo Libre de Caja (\(FLC\)) para los primeros
+                    tres años.
+
+                    Calculo el \(EBITDA\) (Earnings Before Interest, Taxes,
+                    Depreciation, and Amortization) como la diferencia entre los
+                    ingresos anuales y los costos operativos.
+                    \begin{equation*}
+                        EBITDA = X - OPEX
+                               = \text{U\textdollar S} \ \num{80000}
+                                 - \text{U\textdollar S} \ \num{35000}
+                               = \text{U\textdollar S} \ \num{45000}
+                    \end{equation*}
+
+                    Calculo el \(EBIT\) (Earnings Before Interest and Taxes)
+                    como la diferencia entre el \(EBITDA\), la depreciación y
+                    amortización.
+                    \begin{equation*}
+                        EBIT = EBITDA - D\&A
+                             = \text{U\textdollar S} \ \num{45000}
+                               - \text{U\textdollar S} \ \num{20000}
+                             = \text{U\textdollar S} \ \num{25000}
+                    \end{equation*}
+
+                    Calculo el \(NOPAT\) (Net Operating Profit After Taxes) como
+                    el restante del \(EBIT\) luego de aplicar la alícuota del
+                    impuesto a las ganancias.
+                    \begin{equation*}
+                        NOPAT
+                        = EBIT \cdot \left( 1 - T \right)
+                        = \text{U\textdollar S} \ \num{25000} \cdot \left( 1 - \num{0.3} \right)
+                        = \text{U\textdollar S} \ \num{17500}
+                    \end{equation*}
+
+                    Calculo el FLC (Flujo Libre de Caja) como la suma del NOPAT
+                    y la depreciación y amortización. No se consideran
+                    reinversiones en CAPEX ni variaciones de capital de trabajo.
+                    \begin{equation*}
+                        FLC = NOPAT + D\&A
+                            = \text{U\textdollar S} \ \num{17500}
+                              + \text{U\textdollar S} \ \num{20000}
+                            = \text{U\textdollar S} \ \num{37500}
+                    \end{equation*}
+
+                    El Flujo Libre de Caja es el mismo para los tres años.
+                    \begin{equation*}
+                        FLC_1 = FLC_2
+                              = FLC_3
+                              = \text{U\textdollar S} \ \num{37500}
+                    \end{equation*}
+              \item Determine el \(VAN\) y la viabilidad del proyecto.
+
+                    Calculo el \(VAN\) (Valor Actual Neto) del proyecto
+                    utilizando la inversión inicial \(I\), los flujos de caja
+                    libres \(FLC\) y el promedio ponderado del costo de capital
+                    \(WACC\).
+                    \begin{equation*}
+                        VAN
+                        = -I
+                          + \sum_{t=1}^3 \frac{FLC_t}{\left( 1 - WACC \right)^t}
+                        = -\text{U\textdollar S} \ \num{60000}
+                          + \sum_{t=1}^3 \frac{\text{U\textdollar S} \ \num{37500}}{\left( 1 - \num{0.112} \right)^t}
+                        = \text{U\textdollar S} \ \num{83339.788}
+                    \end{equation*}
+
+                    Como \(VAN > 0\), el proyecto genera suficiente valor para
+                    cubrir el pago de la deuda y proporcionar el rendimiento
+                    exigido por los accionistas. Por lo tanto, el proyecto es
+                    viable.
+          \end{enumerate}
+\end{enumerate}
+
 \end{document}

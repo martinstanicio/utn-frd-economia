@@ -16,18 +16,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Compile LaTeX document
-        uses: xu-cheng/latex-action@v3
-        with:
-          root_file: main.tex
-          args: -pdf -outdir=build -interaction=nonstopmode -file-line-error
-
       - name: Generate release name
         id: release_name
         run: |
           NAME="${GITHUB_REPOSITORY#*/}-$(TZ='America/Argentina/Buenos_Aires' date +'%Y%m%d-%H%M%S')"
           echo "name=$NAME" >> "$GITHUB_OUTPUT"
-          mv build/main.pdf "build/$NAME.pdf"
+
+      - name: Compile LaTeX document
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          args: -pdf -outdir=build -jobname=${{ steps.release_name.outputs.name }} -interaction=nonstopmode -file-line-error
 
       - name: Publish PDF to GitHub Releases
         uses: softprops/action-gh-release@v2

@@ -24,11 +24,14 @@ jobs:
 
       - name: Generate release name
         id: release_name
-        run: echo "name=${GITHUB_REPOSITORY#*/}-$(TZ='America/Argentina/Buenos_Aires' date +'%Y%m%d-%H%M%S')" >> "$GITHUB_OUTPUT"
+        run: |
+          NAME="${GITHUB_REPOSITORY#*/}-$(TZ='America/Argentina/Buenos_Aires' date +'%Y%m%d-%H%M%S')"
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+          mv build/main.pdf "build/$NAME.pdf"
 
       - name: Publish PDF to GitHub Releases
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.release_name.outputs.name }}
           name: ${{ steps.release_name.outputs.name }}
-          files: build/main.pdf
+          files: build/${{ steps.release_name.outputs.name }}.pdf

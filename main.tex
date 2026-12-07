@@ -387,6 +387,95 @@
           Como \(F_{18} < P\), el monto acumulado a los 18 años no alcanza para
           cubrir el costo de la carrera de ingeniería. Por lo tanto, no le
           alcanzará para completar su carrera en 5 años.
+
+    \item Una planta industrial para fabricar ácido tricloro isocianúrico
+          comercial (cloro sólido para piletas), tiene una inversión de
+          \(\text{U\textdollar S} \ \num{11000000}\). Se opera con 4 personas
+          por turno con un salario medio de 4 millones de pesos cada uno. Tiene
+          un costo de materias primas de
+          \(\text{U\textdollar S} \ \num{22000000}\) al año e ingresos por
+          ventas de \(\text{U\textdollar S} \ \num{58000000}\). Si el costo de
+          endeudamiento para un \(\num{60}\%\) de la inversión es de
+          \(\num{11}\%\) anual en \(\text{U\textdollar S}\) y la tasa de corte
+          requerida por los accionistas es del \(\num{14}\%\) anual en
+          \(\text{U\textdollar S}\). Determine viabilidad o no del proyecto.
+
+          Es necesario convertir los salarios a dólares estadounidenses para
+          operar con una única moneda. Asumo una tasa de cambio de
+          \(\text{U\textdollar S} \ \num{1} = \mathdollar \ \num{1550}\).
+          \begin{equation*}
+              S
+              =       \mathdollar \ \num{4000000} \cdot \frac{\text{U\textdollar S} \ \num{1}}{\mathdollar \ \num{1550}}
+              \approx \text{U\textdollar S} \ \num{2580.65}
+          \end{equation*}
+
+          Comienzo calculando el \(EBITDA\) como la diferencia entre los
+          ingresos por ventas \(Q\) y los costos operativos \(OPEX\). Los costos
+          operativos deben contemplar los salarios y los costos de materias
+          primas. Para una operación constante, se necesitan tres turnos de ocho
+          horas cada día, y un turno adicional de franco; en total, se necesitan
+          dieciséis personas para operar la planta, y por cada uno de ellos se
+          deben pagar trece sueldos al año contando el aguinaldo.
+          \begin{align*}
+              EBITDA & = Q - OPEX                                                                                                                                                 \\
+                     & = \text{U\textdollar S} \ \num{58000000} - \left( 16 \cdot 13 \cdot \text{U\textdollar S} \ \num{2580.65} + \text{U\textdollar S} \ \num{22000000} \right) \\
+                     & = \text{U\textdollar S} \ \num{35463225}
+          \end{align*}
+
+          Calculo el \(EBIT\) como la diferencia entre el \(EBITDA\) y la
+          depreciación y amortización \(D\&A\). Como la consigna no la menciona,
+          asumo que es nula.
+          \begin{equation*}
+              EBIT = EBITDA - D\&A
+                   = EBITDA - 0
+                   = \text{U\textdollar S} \ \num{35463225}
+          \end{equation*}
+
+          Calculo el \(NOPAT\) como la diferencia entre el \(EBIT\) y los
+          impuestos. Asumo un impuesto a las ganancias del \(T = 30\%\).
+          \begin{equation*}
+              NOPAT
+              = EBIT \cdot \left( 1 - T \right)
+              = \text{U\textdollar S} \ \num{35463225} \cdot \left( 1 - 0.3 \right)
+              = \text{U\textdollar S} \ \num{24824258}
+          \end{equation*}
+
+          Calculo el flujo libre de caja \(FLC\) como la diferencia entre el
+          \(NOPAT\), los costos de inversión \(CAPEX\) y las variaciones de
+          capital de trabajo \(\Delta NWC\), sumado a la depreciación y
+          amortización \(D\&A\). Como la consigna no menciona ninguna de estas
+          variables, asumo que son nulas.
+          \begin{equation*}
+              FLC = NOPAT - CAPEX - \Delta NWC + D\&A
+                  = NOPAT - 0 - 0 + 0
+                  = \text{U\textdollar S} \ \num{24824258}
+          \end{equation*}
+
+          Calculo el costo promedio ponderado de capital \(WACC\) considerando
+          que, de la inversión inicial de
+          \(I = \text{U\textdollar S} \ \num{11000000}\), el \(D / V = 60\%\) es
+          financiado con deuda a una tasa anual del \(k_d = 11\%\) y el
+          \(E / V = 40\%\) restante es financiado por accionistas a una tasa
+          exigida del \(k_e = 14\%\).
+          \begin{equation*}
+              WACC = \frac{E}{V} \cdot k_e
+                     + \frac{D}{V} \cdot k_d \cdot \left( 1 - T \right)
+                   = 0.4 \cdot 0.14
+                     + 0.6 \cdot 0.11 \cdot \left( 1 - 0.3 \right)
+                   = \num{0.1022}
+          \end{equation*}
+
+          Calculo el valor económico agregado \(EVA\) como la diferencia entre
+          el \(NOPAT\) y el costo del capital \(I \cdot WACC\).
+          \begin{equation*}
+              EVA = NOPAT - I \cdot WACC
+                  = \text{U\textdollar S} \ \num{24824258}
+                    - \text{U\textdollar S} \ \num{11000000} \cdot \num{0.1022}
+                  = \text{U\textdollar S} \ \num{23700058}
+          \end{equation*}
+
+          Como \(EVA > 0\), el proyecto es capaz de generar valor económico
+          agregado en cada periodo de operación. Por lo tanto, es viable.
 \end{enumerate}
 
 \section{Ejercicios generados por IA}
